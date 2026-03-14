@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Video Summarizer</title>
+  </head>
+  <body>
+    <h2>Video Summarization</h2>
+
+    <form method="post">
+      <input type="text" name="video_url" placeholder="Enter YouTube URL" />
+      <button type="submit">Summarize</button>
+    </form>
+
+    {% if summary %}
+    <h3>Summary:</h3>
+    <p>{{summary}}</p>
+    {% endif %}
+  </body>
+</html>
